@@ -35,6 +35,7 @@ PRIVACY = """<h1>Privacy policy</h1>
 <tr><td>Messages, attachments and labels</td><td>To show, search and organize mail, and to announce new mail</td></tr>
 <tr><td>Permission to change mail</td><td>To archive, star, trash or mark messages when the user does so in {N}, or turns on marking mail as read when opened</td></tr>
 <tr><td>Permission to send mail</td><td>To send a message after the user presses Send</td></tr>
+<tr><td>To, Cc and Bcc lines of mail sent in the past year (0.9.2 and later)</td><td>To recognize mail from people the user has written to</td></tr>
 <tr><td>Email address, sender name and profile photo</td><td>To identify each account and put the right name on sent mail</td></tr>
 </table>
 <p>Google combines reading, changing and sending mail in one permission. {N} never deletes mail permanently from Gmail. It uses this data only for the features above.</p>
@@ -42,14 +43,14 @@ PRIVACY = """<h1>Privacy policy</h1>
 <h2>What is stored, and where</h2>
 <p>Everything {N} keeps is on its user's PC:</p>
 <ul>
-<li><strong>Encrypted with Windows data protection:</strong> downloaded messages and attachments, labels, drafts, settings and profile photos. Only the same Windows account can unlock them.</li>
+<li><strong>Encrypted with Windows data protection:</strong> downloaded messages and attachments, labels, drafts, settings, profile photos and, from 0.9.2, the addresses the user has written to with the date of the latest message to each. Only the same Windows account can unlock them.</li>
 <li><strong>In Windows Credential Manager:</strong> the Google sign-in token for each account.</li>
 <li><strong>Not encrypted:</strong> account addresses and the names and colors given to them, message times and IDs, snooze times and sync details. They are in {N}'s data folder, which is limited to the user's Windows account, Windows itself and the PC's administrators.</li>
 <li><strong>In the Downloads folder:</strong> attachments the user saves. These are ordinary files.</li>
 </ul>
 
 <h2>How long it is kept</h2>
-<p>{N} keeps about the last 30 days of mail, plus starred, snoozed and set-aside messages. Older mail is removed from the PC as {N} syncs, and stays in Gmail. Drafts stay until they are sent or discarded.</p>
+<p>{N} keeps about the last 30 days of mail, plus starred, snoozed and set-aside messages. Older mail is removed from the PC as {N} syncs, and stays in Gmail. Drafts stay until they are sent or discarded. Addresses the user has written to stop being used a year after the latest message to them, and are deleted at the next daily check.</p>
 
 <h2>What leaves the PC</h2>
 <ul>
@@ -73,7 +74,7 @@ PRIVACY = """<h1>Privacy policy</h1>
 <p>No app can promise complete security. {N}'s encryption doesn't stop malware running on the PC, or someone using the PC while it is unlocked. Notifications can show a sender and subject on the screen, and can be turned off in settings. A screen lock, Windows updates, device encryption and Google's 2-Step Verification all help.</p>
 
 <h2>Deleting data and removing access</h2>
-<p>Disconnecting an account in {N}'s settings deletes its sign-in token, account details, drafts and downloaded mail from the PC, and asks Google to end {N}'s access. If Google can't be reached, access can be removed on the <a href="https://myaccount.google.com/connections">Google Account connections page</a>. Mail in Gmail and files in Downloads aren't affected.</p>
+<p>Disconnecting an account in {N}'s settings deletes its sign-in token, account details, drafts, downloaded mail and the addresses the user has written to from the PC, and asks Google to end {N}'s access. If Google can't be reached, access can be removed on the <a href="https://myaccount.google.com/connections">Google Account connections page</a>. Mail in Gmail and files in Downloads aren't affected.</p>
 <p>Disconnect every account before uninstalling {N}, because uninstalling doesn't end its access to Google.</p>
 
 <h2>Changes and questions</h2>
